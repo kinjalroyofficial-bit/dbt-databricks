@@ -1,0 +1,9 @@
+version: 2
+
+models:
+  - name: startup_metrics
+    columns:
+      - name: sector
+        tests:
+          - not_null
+          - unique

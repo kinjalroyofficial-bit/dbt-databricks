@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: startup_src
+    catalog: mlops_learning
+    schema: dev
+    tables:
+      - name: startup_silver
